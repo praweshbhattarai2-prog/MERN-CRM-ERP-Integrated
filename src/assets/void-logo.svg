@@ -1,0 +1,50 @@
+<svg width="260" height="100" viewBox="0 0 260 100" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background -->
+  <rect width="260" height="100" fill="slateblue" rx="20" ry="20" />
+
+  <!-- Centered content group -->
+  <g transform="translate(130, 0)">
+
+    <!-- V -->
+    <text
+      x="-65"
+      y="75"
+      font-family="Montserrat, sans-serif"
+      font-weight="700"
+      font-size="65"
+      fill="white"
+      text-anchor="middle"
+    >
+      V
+    </text>
+
+    <!-- O circle -->
+    <circle cx="0" cy="40" r="25" fill="none" stroke="white" stroke-width="6" />
+
+    <!-- Infinity -->
+    <path
+      d="M -24 40 C -24 30, -12 30, -12 40 C -12 50, -24 50, -24 40 Z
+         M -12 40 C -12 30, 0 30, 0 40 C 0 50, -12 50, -12 40 Z"
+      stroke="white"
+      stroke-width="5"
+      fill="none"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- ID -->
+    <text
+      x="65"
+      y="75"
+      font-family="Montserrat, sans-serif"
+      font-weight="700"
+      font-size="65"
+      fill="white"
+      text-anchor="middle"
+    >
+      ID
+    </text>
+
+  </g>
+</svg>
